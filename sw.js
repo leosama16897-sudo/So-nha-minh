@@ -1,6 +1,6 @@
 /* Giữ sẵn trang để mở được khi mất mạng. Chỉ lưu các file của chính trang này, không lưu số liệu. */
-var V = 'sotc-dfa75cfefe';
-var FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+var V = 'sotc-c0dd6074ee';
+var FILES = ['./', 'manifest.webmanifest', 'bevi-180.png', 'bevi-192.png', 'bevi-512.png', 'bevi-badge.png', 'manifest-macdinh.webmanifest', 'manifest-hong.webmanifest', 'manifest-tailoc.webmanifest', 'manifest-dangian0.webmanifest', 'manifest-dangian1.webmanifest', 'manifest-dangian2.webmanifest', 'manifest-dangian3.webmanifest', 'manifest-dangian4.webmanifest', 'manifest-dangian5.webmanifest', 'manifest-dangian6.webmanifest', 'manifest-dangian7.webmanifest', 'manifest-dangian8.webmanifest', 'manifest-dangian9.webmanifest', 'manifest-dangian10.webmanifest', 'manifest-dangian11.webmanifest', 'icon-macdinh-180.png', 'icon-macdinh-192.png', 'icon-macdinh-512.png', 'icon-hong-180.png', 'icon-hong-192.png', 'icon-hong-512.png', 'icon-tailoc-180.png', 'icon-tailoc-192.png', 'icon-tailoc-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(V).then(function (c) { return c.addAll(FILES.map(function (f) { return new Request(f, { cache: 'reload' }); })); }).then(function () { return self.skipWaiting(); }));
@@ -15,7 +15,7 @@ self.addEventListener('push', function (e) {
   var d;
   try { d = e.data.json(); } catch (x) { d = { notification: { body: e.data ? e.data.text() : '' } }; }
   var n = d.notification || d;
-  e.waitUntil(self.registration.showNotification(n.title || 'Sổ nhà mình', { body: n.body || '', icon: 'icon-192.png', badge: 'icon-192.png', tag: n.tag || 'so-nha-minh', data: { url: n.navigate || './' } }));
+  e.waitUntil(self.registration.showNotification(n.title || 'Sổ nhà mình', { body: n.body || '', icon: 'bevi-192.png', badge: 'bevi-badge.png', tag: n.tag || 'so-nha-minh', data: { url: n.navigate || './' } }));
 });
 self.addEventListener('notificationclick', function (e) {
   e.notification.close();

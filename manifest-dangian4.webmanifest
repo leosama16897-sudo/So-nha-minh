@@ -1,0 +1,31 @@
+{
+  "name": "Sổ nhà mình",
+  "short_name": "Sổ nhà mình",
+  "description": "Sổ thu chi của gia đình",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6edd9",
+  "theme_color": "#f6edd9",
+  "icons": [
+    {
+      "src": "icon-dangian4-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-dangian4-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-dangian4-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

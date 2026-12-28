@@ -1,0 +1,31 @@
+{
+  "name": "Sổ nhà mình",
+  "short_name": "Sổ nhà mình",
+  "description": "Sổ thu chi của gia đình",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfbfe",
+  "theme_color": "#fbfbfe",
+  "icons": [
+    {
+      "src": "icon-macdinh-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-macdinh-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-macdinh-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
