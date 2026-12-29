@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7ebcb",
-  "theme_color": "#f7ebcb",
+  "background_color": "#f1ede2",
+  "theme_color": "#f1ede2",
   "icons": [
     {
       "src": "icon-hanoi-192.png",

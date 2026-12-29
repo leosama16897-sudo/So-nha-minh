@@ -1,5 +1,5 @@
 /* Giữ sẵn trang để mở được khi mất mạng. Chỉ lưu các file của chính trang này, không lưu số liệu. */
-var V = 'sotc-4296aefb24';
+var V = 'sotc-219ddea2ea';
 var FILES = ['./', 'manifest.webmanifest', 'bevi-180.png', 'bevi-192.png', 'bevi-512.png', 'bevi-badge.png', 'manifest-macdinh.webmanifest', 'manifest-hong.webmanifest', 'manifest-meo.webmanifest', 'manifest-hanoi.webmanifest', 'manifest-tailoc.webmanifest', 'manifest-pixel.webmanifest', 'manifest-dangian0.webmanifest', 'manifest-dangian1.webmanifest', 'manifest-dangian2.webmanifest', 'manifest-dangian3.webmanifest', 'manifest-dangian4.webmanifest', 'manifest-dangian5.webmanifest', 'manifest-dangian6.webmanifest', 'manifest-dangian7.webmanifest', 'manifest-dangian8.webmanifest', 'manifest-dangian9.webmanifest', 'manifest-dangian10.webmanifest', 'manifest-dangian11.webmanifest', 'icon-macdinh-180.png', 'icon-macdinh-192.png', 'icon-macdinh-512.png', 'icon-hong-180.png', 'icon-hong-192.png', 'icon-hong-512.png', 'icon-meo-180.png', 'icon-meo-192.png', 'icon-meo-512.png', 'icon-hanoi-180.png', 'icon-hanoi-192.png', 'icon-hanoi-512.png', 'icon-tailoc-180.png', 'icon-tailoc-192.png', 'icon-tailoc-512.png', 'icon-pixel-180.png', 'icon-pixel-192.png', 'icon-pixel-512.png'];
 
 self.addEventListener('install', function (e) {
