@@ -7,6 +7,8 @@ Phông chữ nhúng trong app, cấp phép theo SIL Open Font License 1.1 (toàn
 - Patrick Hand: Copyright (c) 2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)
 - Paytone One: Copyright 2011 The Paytone Project Authors (https://github.com/googlefonts/paytoneFont)
 - Phudu: Copyright 2022 The Phudu Project Authors (https://github.com/duongtrtype/DTPhudu)
+- VT323: Copyright 2011 The VT323 Project Authors (peter.hull@oikoi.com)
+- Handjet: Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/handjet)
 
 Thư viện đọc, ghi file nén: JSZip, dùng theo giấy phép MIT.
 
